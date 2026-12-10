@@ -47,7 +47,8 @@ A high-level view of financial performance and reported sales targets.
 
 **Interactive Filters:** Year, Quarter and Region.
 
-[![Executive Sales Overview](./Page_1_Executive_Sales_Overview.png)](./Page_1_Executive_Sales_Overview.png)
+<img width="866" height="488" alt="Page 1" src="https://github.com/user-attachments/assets/7bbc6b81-b92a-441b-b0f8-2ee02597ca46" />
+
 
 ---
 
@@ -72,7 +73,8 @@ An analytical view of product performance, geographical revenue distribution and
 
 **Interactive Filters:** Year, Category and State.
 
-[![Product and Regional Performance](./Page_2_Product_Regional_Performance.png)](./Page_2_Product_Regional_Performance.png)
+<img width="869" height="484" alt="Page 2" src="https://github.com/user-attachments/assets/5b05966f-3748-4f3a-ad21-e43f76962923" />
+
 
 ---
 
@@ -97,7 +99,8 @@ A focused view of dealer engagement, customer composition and marketing budget u
 
 **Interactive Filters:** Year and Dealer Type.
 
-[![Dealer and Customer Intelligence](./Page_3_Dealer_Customer_Intelligence.png)](./Page_3_Dealer_Customer_Intelligence.png)
+<img width="872" height="488" alt="Page 3" src="https://github.com/user-attachments/assets/0e3b51d1-d716-4f23-8212-dd95f336d46b" />
+
 
 ---
 
@@ -105,7 +108,7 @@ A focused view of dealer engagement, customer composition and marketing budget u
 
 Explore the report pages, interactive slicers, KPI cards and custom page navigation in the dashboard walkthrough.
 
-[▶️ Watch the Dashboard Walkthrough](./Dashboard_Walkthrough.mp4)
+https://1drv.ms/v/c/add06c1d01a88aae/IQAXPZqVi6jFQ4c-1kx-K5XFAYUtHBNXMANnm6K1ORDWDHg?e=TF7zcT
 
 ---
 
